@@ -143,7 +143,7 @@ export default function PortfolioSite() {
 
         if (visibleSections.length > 0) {
           const currentId = visibleSections[0].target.id;
-          setActive(sectionToMenu[currentId]);
+          setActive(sectionToMenu[currentId as keyof typeof sectionToMenu]);
         }
       },
       {
