@@ -1084,7 +1084,7 @@ export default function PortfolioSite() {
               <h1 className="portfolio-name">Farhan Fayaz</h1>
 
               <p>
-                Actuellement étudiant en deuxième année de BUT Sciences des
+                Actuellement étudiant en troisième année de BUT Sciences des
                 Données à l&apos;IUT de Villetaneuse, Université Sorbonne Paris
                 Nord. Depuis longtemps, je suis attiré par les chiffres, les
                 raisonnements logiques et la manière dont les données peuvent
@@ -1099,9 +1099,7 @@ export default function PortfolioSite() {
                 les projets concrets réalisés pendant le BUT, car ils me
                 permettent de relier la théorie à la pratique et de développer
                 une véritable démarche d&apos;analyse. Mon projet professionnel
-                est de devenir Data Scientist dans le domaine de la finance,
-                plus particulièrement dans l&apos;analyse des marchés
-                financiers. Ce qui m&apos;attire dans cet univers, c&apos;est
+                est de devenir Data Scientist. Ce qui m&apos;attire dans cet univers, c&apos;est
                 son caractère dynamique, évolutif et lié à de nombreux facteurs
                 économiques, politiques et géopolitiques.
               </p>
