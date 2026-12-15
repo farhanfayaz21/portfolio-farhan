@@ -4,8 +4,8 @@ export default function PortfolioSite() {
   const [active, setActive] = useState("A PROPOS DE MOI");
   const [openCompetence, setOpenCompetence] = useState("Python");
   const [openSoftSkill, setOpenSoftSkill] = useState("Esprit d’équipe");
-  const [selectedProjectCategory, setSelectedProjectCategory] = useState(null);
-  const [selectedProjectImage, setSelectedProjectImage] = useState(null);
+  const [selectedProjectCategory, setSelectedProjectCategory] = useState<keyof typeof projectDetails | null>(null);
+  const [selectedProjectImage, setSelectedProjectImage] = useState<string | null>(null);
 
   const competences = [
     {
@@ -1288,7 +1288,7 @@ export default function PortfolioSite() {
                       type="button"
                       className="project-category-card"
                       onClick={() => {
-                        setSelectedProjectCategory(category.key);
+                        setSelectedProjectCategory(category.key as keyof typeof projectDetails);
                         setSelectedProjectImage(null);
                       }}
                     >
